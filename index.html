@@ -24,13 +24,25 @@
             font-family: 'Cairo', sans-serif;
             color: #fff;
             text-align: center;
-            background: url('background.jpg') center center / cover fixed no-repeat;
+            background-color: #101827;
             position: relative;
             isolation: isolate;
         }
 
-        /* طبقة تعتيم خفيفة */
+        /* صورة الخلفية: ثابتة ولا تتكرر */
         body::before {
+            content: "";
+            position: fixed;
+            inset: 0;
+            background-image: url('background.jpg');
+            background-position: center center;
+            background-size: cover;
+            background-repeat: no-repeat;
+            z-index: -2;
+        }
+
+        /* طبقة التعتيم */
+        body::after {
             content: "";
             position: fixed;
             inset: 0;
@@ -42,6 +54,7 @@
             max-width: 420px;
             margin: auto;
             position: relative;
+            z-index: 1;
         }
 
         /* عنوان الترحيب */
@@ -76,19 +89,26 @@
             align-items: center;
             justify-content: center;
             gap: 12px;
+
             width: 100%;
             padding: 13px 18px;
             margin: 12px 0;
+
             background: rgba(0, 0, 0, 0.38);
             color: #fff;
             text-decoration: none;
+
             border: 1px solid rgba(255, 255, 255, 0.35);
             border-radius: 14px;
+
             font-size: 16px;
             font-weight: 600;
+
             backdrop-filter: blur(10px);
             -webkit-backdrop-filter: blur(10px);
+
             box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+
             transition: all 0.3s ease;
         }
 
@@ -135,9 +155,11 @@
         footer {
             margin-top: 35px;
             padding: 20px 10px;
+
             color: #fff;
             font-size: 13px;
             line-height: 2;
+
             text-shadow: 0 2px 8px rgba(0,0,0,0.9);
         }
 
@@ -152,15 +174,10 @@
             text-decoration: none;
         }
 
-        /* تحسين الخلفية والعرض على الموبايل */
+        /* إعدادات الموبايل */
         @media (max-width: 480px) {
             body {
                 padding: 25px 15px;
-                background-image: url('background.jpg');
-                background-position: center top;
-                background-size: 100% auto;
-                background-repeat: repeat-y;
-                background-attachment: scroll;
             }
 
             h1 {
@@ -174,6 +191,13 @@
             .social-btn {
                 font-size: 15px;
                 padding: 12px;
+            }
+
+            /* الخلفية تظهر مرة واحدة فقط */
+            body::before {
+                background-size: cover;
+                background-position: center center;
+                background-repeat: no-repeat;
             }
         }
     </style>
