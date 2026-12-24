@@ -1,18 +1,11 @@
-<!DOCTYPE html>
-<html lang="ar" dir="rtl">
-
-<head>
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0"><title>الصفا ميديكل - حساباتنا الرسمية</title><link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"><style>
 
-<!-- غيّر اسم المحل هنا في عنوان الصفحة -->
-<title>الصفا ميديكل - حساباتنا الرسمية</title>
-
-<!-- Font Awesome Icons -->
-<link rel="stylesheet"
-href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-
-<style>
+* {
+    box-sizing: border-box;
+}
 
 body {
     background: url('background.jpg') center center / cover fixed no-repeat;
@@ -20,6 +13,8 @@ body {
     font-family: Arial, sans-serif;
     text-align: center;
     padding: 30px 15px;
+    margin: 0;
+    min-height: 100vh;
 }
 
 .container {
@@ -31,18 +26,23 @@ h1 {
     font-size: 28px;
     margin-bottom: 10px;
     line-height: 1.4;
+    color: white;
+    text-shadow: 2px 2px 6px #000;
 }
 
 .store-name {
-    color: #38bdf8;
+    color: white;
     display: block;
     font-size: 30px;
+    text-shadow: 2px 2px 8px #000;
 }
 
 h2 {
     font-size: 20px;
     margin-top: 35px;
     margin-bottom: 20px;
+    color: white;
+    text-shadow: 2px 2px 6px #000;
 }
 
 .social-btn {
@@ -50,8 +50,8 @@ h2 {
     align-items: center;
     justify-content: center;
     gap: 12px;
-    background: white;
-    color: #101827;
+    background: rgba(0, 0, 0, 0.88);
+    color: white;
     text-decoration: none;
     padding: 16px;
     margin: 15px 0;
@@ -59,11 +59,13 @@ h2 {
     font-size: 18px;
     font-weight: bold;
     transition: 0.3s;
+    border: 1px solid rgba(255,255,255,0.18);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.25);
 }
 
 .social-btn:hover {
-    transform: scale(1.04);
-    background: #e5e7eb;
+    transform: scale(1.03);
+    background: rgba(20,20,20,0.98);
 }
 
 .social-btn i {
@@ -73,7 +75,7 @@ h2 {
 /* Social Media Colors */
 
 .facebook i { color: #1877F2; }
-.tiktok i { color: #000000; }
+.tiktok i { color: #ffffff; }
 .instagram i { color: #E1306C; }
 .whatsapp i { color: #25D366; }
 .youtube i { color: #FF0000; }
@@ -82,21 +84,23 @@ h2 {
 
 .vodafone i { color: #E60000; }
 .etisalat i { color: #00A859; }
-.instapay i { color: #6B36A8; }
+.instapay i { color: #A879E8; }
 
 .footer {
     margin-top: 35px;
     padding-top: 20px;
-    border-top: 1px solid #1f2937;
+    border-top: 1px solid rgba(255,255,255,0.35);
     font-size: 13px;
-    color: #aaa;
+    color: white;
+    text-shadow: 1px 1px 4px #000;
 }
 
 .company-credit {
     margin-top: 12px;
     font-size: 14px;
-    color: #e5e7eb;
+    color: white;
     font-weight: bold;
+    text-shadow: 1px 1px 5px #000;
 }
 
 .company-contact {
@@ -115,7 +119,7 @@ h2 {
     width: 38px;
     height: 38px;
     border-radius: 50%;
-    background: #1f2937;
+    background: rgba(0,0,0,0.85);
     text-decoration: none;
     font-size: 18px;
     transition: 0.3s;
@@ -135,90 +139,58 @@ h2 {
 
 .company-number {
     font-size: 15px;
-    color: #cbd5e1;
+    color: white;
     letter-spacing: 0.5px;
+    text-shadow: 1px 1px 4px #000;
 }
 
-</style>
-</head>
-
-<body>
-
-<div class="container">
-
-<!-- ==================== رسالة الترحيب ==================== -->
-<h1>
+</style></head><body><div class="container"><h1>
     أهلاً بيك في
     <span class="store-name">الصفا ميديكل</span>
     👋
-</h1>
-<!-- ======================================================= -->
-
-<h2>حساباتنا على مواقع التواصل</h2>
-
-<a class="social-btn facebook" href="FACEBOOK_LINK" target="_blank">
+</h1><h2>حساباتنا على مواقع التواصل</h2><a class="social-btn facebook" href="FACEBOOK_LINK" target="_blank">
 <i class="fa-brands fa-facebook"></i>
 Facebook
-</a>
-
-<a class="social-btn tiktok" href="TIKTOK_LINK" target="_blank">
+</a><a class="social-btn tiktok" href="TIKTOK_LINK" target="_blank">
 <i class="fa-brands fa-tiktok"></i>
 TikTok
-</a>
-
-<a class="social-btn instagram" href="INSTAGRAM_LINK" target="_blank">
+</a><a class="social-btn instagram" href="INSTAGRAM_LINK" target="_blank">
 <i class="fa-brands fa-instagram"></i>
 Instagram
-</a>
-
-<a class="social-btn whatsapp" href="WHATSAPP_LINK" target="_blank">
+</a><a class="social-btn whatsapp" href="WHATSAPP_LINK" target="_blank">
 <i class="fa-brands fa-whatsapp"></i>
 WhatsApp
-</a>
-
-<a class="social-btn youtube" href="YOUTUBE_LINK" target="_blank">
+</a><a class="social-btn youtube" href="YOUTUBE_LINK" target="_blank">
 <i class="fa-brands fa-youtube"></i>
 YouTube
-</a>
-
-
-<h2>وسائل الدفع الإلكتروني 💳</h2>
-
-<a class="social-btn vodafone" href="tel:01000000000">
+</a><h2>وسائل الدفع الإلكتروني 💳</h2><a class="social-btn vodafone" href="tel:01000000000">
 <i class="fa-solid fa-wallet"></i>
 Vodafone Cash
-</a>
-
-<a class="social-btn etisalat" href="tel:01100000000">
+</a><a class="social-btn etisalat" href="tel:01100000000">
 <i class="fa-solid fa-wallet"></i>
 Etisalat Cash
-</a>
-
-<a class="social-btn instapay" href="INSTAPAY_LINK" target="_blank">
+</a><a class="social-btn instapay" href="INSTAPAY_LINK" target="_blank">
 <i class="fa-solid fa-money-bill-transfer"></i>
 InstaPay
-</a>
+</a><div class="footer"><div>جميع الحقوق محفوظة ©</div>
 
-
-<div class="footer">
-    <div>جميع الحقوق محفوظة ©</div>
-    
-    <div class="company-credit">
-        تصميم وتنفيذ: شركة المهندس لتكويد وطباعة الباركود
-    </div>
-    
-    <div class="company-contact">
-        <a class="wa-icon" href="https://wa.me/201069146385" target="_blank" title="تواصل واتساب">
-            <i class="fa-brands fa-whatsapp"></i>
-        </a>
-        <a class="phone-icon" href="tel:01069146385" title="اتصال هاتفي">
-            <i class="fa-solid fa-phone"></i>
-        </a>
-        <span class="company-number">01069146385</span>
-    </div>
+<div class="company-credit">
+    تصميم وتنفيذ: شركة المهندس لتكويد وطباعة الباركود
 </div>
+
+<div class="company-contact">
+
+    <a class="wa-icon" href="https://wa.me/201069146385" target="_blank" title="تواصل واتساب">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <a class="phone-icon" href="tel:01069146385" title="اتصال هاتفي">
+        <i class="fa-solid fa-phone"></i>
+    </a>
+
+    <span class="company-number">01069146385</span>
 
 </div>
 
-</body>
+</div></div></body>
 </html>
